@@ -72,4 +72,4 @@ Yes, it works on all 3DS models with CFW.
 Not currently, but it may be considered for future releases.
 
 **How do I report a bug?**
-Open an issue on the [[GitHub Issues page](https://github.com/veylo-3DS/Tunez-3DS/issues)](https://github.com/veylo-3DS/Tunez-3DS/issues) with as much detail as possible — what you were doing, what happened, and which version you're using.
+Open an issue on the [[GitHub Issues page](https://github.com/veylo-3DS/Tunez-3DS/issues)] with as much detail as possible — what you were doing, what happened, and which version you're using.
