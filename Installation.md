@@ -3,8 +3,8 @@
 ## Requirements
 
 - A Nintendo 3DS, 3DS XL, 2DS, New 3DS, or New 2DS
-- Custom firmware installed (e.g. [[Luma3DS](https://github.com/LumaTeam/Luma3DS)](https://github.com/LumaTeam/Luma3DS))
-- [[FBI](https://github.com/Steveice10/FBI)](https://github.com/Steveice10/FBI) or another CIA title manager
+- Custom firmware installed (e.g. [[Luma3DS](https://github.com/LumaTeam/Luma3DS)]
+- [[FBI](https://github.com/Steveice10/FBI)] or another CIA title manager
 - MP3 files on your SD card
 
 ## Step 1 — Download
